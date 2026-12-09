@@ -24,7 +24,7 @@ struct Profile {
     name: String,
     email: String,
     phone: String,
-    experience_years: u32,
+    experience_years: f32,
     summary: String,
     searches: Vec<String>,
     core_skills: Vec<String>,
