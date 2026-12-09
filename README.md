@@ -20,7 +20,7 @@ You apply yourself – the agent never logs in to any site or applies for you.
 2. **Repo secret:** Settings → Secrets and variables → Actions → New repository secret → Name `GROQ_API_KEY`.
 3. **Pages:** Settings → Pages → Source: **GitHub Actions**. The repo must be **Public**.
 4. **First run:** Actions → **Job Agent** → Run workflow (first run ~3–5 min while Rust compiles; later runs are faster thanks to caching).
-5. Open `https://sandeep-miriyala.github.io/job-finder/` → **Install app** (Android/desktop) or Share → Add to Home Screen (iPhone).
+5. Open `https://rakesh4231.github.io/Job_finder/` → **Install app** (Android/desktop) or Share → Add to Home Screen (iPhone).
 
 ## Project structure
 
