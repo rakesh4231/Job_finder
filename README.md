@@ -36,6 +36,8 @@ You apply yourself – the agent never logs in to any site or applies for you.
 ## Change what it searches for
 Edit `profile.json` → `searches`. They run in 4 groups of 4 – the first 4 lines at 10 AM, the next 4 at 1 PM, then 4 PM, then 8 PM – so every site is covered once a day. Write them like Google searches, e.g. `site:naukri.com .NET technical lead Hyderabad`.
 
+The dashboard date picker filters jobs by the date they were first found (`first_seen`) and defaults to today in India time. Update portal/search queries in `profile.json`; there is no in-app portal settings page.
+
 ## Tracker data
 - Your statuses (Applied, Interview…) and edited letters are saved in the browser on each device.
 - Use **Backup** to download them and **Restore** on another device.
