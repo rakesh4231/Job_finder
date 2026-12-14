@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Job Tracker – Sandeep Miriyala</title>
+<title>Job Tracker – Rakesh</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1f3a5f">
 <link rel="icon" href="icons/icon-192.png">
@@ -91,7 +91,7 @@
   <header>
     <div>
       <h1>Job Tracker</h1>
-      <p class="sub" id="sub">.NET + Agentic AI roles · Sandeep Miriyala</p>
+      <p class="sub" id="sub">.NET + Agentic AI roles · Rakesh</p>
     </div>
     <div class="hbtns">
       <button id="install" class="green">Install app</button>
@@ -259,7 +259,7 @@ function openLetter(id) {
   $("dTitle").textContent = j.title;
   $("dWho").textContent = `${j.company} · ${j.location} · ${j.source}`;
   $("dEmail").value = e.email ?? j.recruiter_email ?? "";
-  $("dSubject").value = e.subject ?? (j.cover_subject || `Application for ${j.title} – Sandeep Miriyala`);
+  $("dSubject").value = e.subject ?? (j.cover_subject || `Application for ${j.title} – Rakesh`);
   $("dLetter").value = e.letter ?? j.cover_letter ?? "";
   $("dApply").href = j.url;
   updateMail();
